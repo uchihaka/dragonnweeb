@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width- device-width" initial scale="1.0">
+        <title> invoice</title>
+        <style>
+            body{
+                font-family: 'Courier New', Courier, monospace;
+                background-color: rgba(21, 44, 212, 0.531);
+                margin: auto;
+                color: rgb(25, 24, 24);
+                height: 100%;
+                justify-content: center;
+                overflow-x: hidden;  
+            }
+            .header{
+                font-family: 'Courier New', Courier, monospace;
+                padding: 5px;
+                color: rgb(188, 190, 203);
+                background-color: rgb(0, 0, 0);
+                text-align: center;
+                font-size: small;
+                overflow: hidden;
+            }
+            .logo img {
+                width: 10%;
+            }
+            .tables{
+                align-items: right;
+                margin: 20px;
+                justify-content: right;
+                padding: 20px;
+                overflow: auto;
+                display: block;
+                border-collapse: collapse;
+                width: 100%;   
+            }
+            .customer-invoice{
+                text-align: left;
+                justify-content: left;
+                padding: 20px;
+            }
+            .wm-bg{
+              background: url("loogo.png") no-repeat center;
+              background-size: 50%;
+              opacity: 20%;
+              position: fixed;
+              top: 0;
+              left: 0;
+              width: 90%;
+              height: 100%;
+              pointer-events: none;
+              z-index: -1;
+            }
+        </style>
+    </head>
+    <body>
+      <div class="wm-bg"></div>
+             <div class="Invoice">
+            <div class="header">
+                <div class="logo">
+                    <img src="loogo.png" alt="company logo">
+                    <div class="invoice-title">
+                        <h1>TIMIX PAINTECOR</h>
+                            <h2>Fresh Coats,Happy Homes</h2>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+
+             <div class="details">
+                <p class="invoice-address"></p>
+                <h3>Adress: Road 3 iworoko, EKITI STATE, NIGERIA.</h3>
+                <h3>Hotline: 09153385916</h3>
+                <h3>Whatsapp: 09035858945</h3>
+            </div>
+            <div class="customer-invoice">
+                <h1><label for="invoice"></label></h1>
+                <input type="text" placeholder="customer name">
+            </div>
+<div class="tables">
+        <table id="invoice" border="1">
+  <tr>
+    <th>Items</th>
+    <th>Quantity</th>
+    <th>Amount</th>
+    <th>Total</th>
+  </tr>
+
+  <tr>
+    <td><input type="text"></td>
+    <td><input type="number" class="qty"></td>
+    <td><input type="number" class="price"></td>
+    <td class="rowTotal">0</td>
+  </tr>
+
+  <tr>
+    <td><input type="text"></td>
+    <td><input type="number" class="qty"></td>
+    <td><input type="number" class="price"></td>
+    <td class="rowTotal">0</td>
+  </tr>
+   <tr>
+    <td><input type="text"></td>
+    <td><input type="number" class="qty"></td>
+    <td><input type="number" class="price"></td>
+    <td class="rowTotal">0</td>
+  </tr>
+ <tr>
+    <td><input type="text"></td>
+    <td><input type="number" class="qty"></td>
+    <td><input type="number" class="price"></td>
+    <td class="rowTotal">0</td>
+  </tr>
+   <tr>
+    <td><input type="text"></td>
+    <td><input type="number" class="qty"></td>
+    <td><input type="number" class="price"></td>
+    <td class="rowTotal">0</td>
+  </tr>
+ <tr>
+    <td><input type="text"></td>
+    <td><input type="number" class="qty"></td>
+    <td><input type="number" class="price"></td>
+    <td class="rowTotal">0</td>
+  </tr>
+   <tr>
+    <td><input type="text"></td>
+    <td><input type="number" class="qty"></td>
+    <td><input type="number" class="price"></td>
+    <td class="rowTotal">0</td>
+  </tr>
+ <tr>
+    <td><input type="text"></td>
+    <td><input type="number" class="qty"></td>
+    <td><input type="number" class="price"></td>
+    <td class="rowTotal">0</td>
+  </tr>
+     <tr>
+    <td><input type="text"></td>
+    <td><input type="number" class="qty"></td>
+    <td><input type="number" class="price"></td>
+    <td class="rowTotal">0</td>
+  </tr>
+ <tr>
+    <td><input type="text"></td>
+    <td><input type="number" class="qty"></td>
+    <td><input type="number" class="price"></td>
+    <td class="rowTotal">0</td>
+  </tr>
+     <tr>
+    <td><input type="text"></td>
+    <td><input type="number" class="qty"></td>
+    <td><input type="number" class="price"></td>
+    <td class="rowTotal">0</td>
+  </tr>
+ <tr>
+    <td><input type="text"></td>
+    <td><input type="number" class="qty"></td>
+    <td><input type="number" class="price"></td>
+    <td class="rowTotal">0</td>
+  </tr>
+     <tr>
+    <td><input type="text"></td>
+    <td><input type="number" class="qty"></td>
+    <td><input type="number" class="price"></td>
+    <td class="rowTotal">0</td>
+  </tr>
+ <tr>
+    <td><input type="text"></td>
+    <td><input type="number" class="qty"></td>
+    <td><input type="number" class="price"></td>
+    <td class="rowTotal">0</td>
+  </tr>
+
+
+    
+  </tr>
+
+  <tr>
+    <td colspan="3" style="text-align:right; font-weight:bold;">TOTAL</td>
+    <td id="grandTotal" style="font-weight:bold;">0</td>
+  </tr>
+</table>
+</div>
+        
+        <button id="sendBtn" class="btn primary" type="submit">Send</button>
+  
+    </body>
+    <script>
+  function calculate() {
+    let grand = 0;
+
+    document.querySelectorAll("#invoice tr").forEach(row => {
+      const qty = row.querySelector(".qty");
+      const price = row.querySelector(".price");
+      const totalCell = row.querySelector(".rowTotal");
+
+      if (qty && price && totalCell) {
+        const rowTotal = (Number(qty.value) * Number(price.value)) || 0;
+        totalCell.textContent = rowTotal;
+        grand += rowTotal;
+      }
+    });
+
+    document.getElementById("grandTotal").textContent = grand;
+  }
+
+  document.querySelectorAll(".qty, .price").forEach(input => {
+    input.addEventListener("input", calculate);
+
+    document.getElementById("sendBtn").addEventListener("click", function(e){
+      
+      calculate();
+      window.print();
+    })
+ });
+</script>
+</html>
